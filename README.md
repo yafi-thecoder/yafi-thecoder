@@ -93,6 +93,7 @@ I studied **BSc Information Technology at The American College** and finished as
 <p align="center">
   <img src="https://raw.githubusercontent.com/yafi-thecoder/yafi-thecoder/output/snake-gold.svg" alt="Contribution snake" width="100%">
 </p>
+
 ---
  
 <p align="center"><b>Open to internships and full-time roles</b> in web and full-stack development.</p>
