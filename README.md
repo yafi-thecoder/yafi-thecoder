@@ -88,17 +88,11 @@ I studied **BSc Information Technology at The American College** and finished as
  
 ---
  
-## 📊 GitHub Stats
- 
+## 🐍 My Contribution 
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yafi-thecoder&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=E8D5B5&text_color=F2EBE0&icon_color=C8A27A" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yafi-thecoder&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=E8D5B5&text_color=F2EBE0" alt="Top languages">
+  <img src="https://raw.githubusercontent.com/yafi-thecoder/yafi-thecoder/output/snake-gold.svg" alt="Contribution snake" width="100%">
 </p>
- 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yafi-thecoder&bg_color=0d0d0d&color=E8D5B5&line=C8A27A&point=ffffff&area=true&area_color=8a6a45&hide_border=true" alt="Contribution graph">
-</p>
- 
 ---
  
 <p align="center"><b>Open to internships and full-time roles</b> in web and full-stack development.</p>
